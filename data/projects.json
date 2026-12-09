@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-09T05:25:54.711Z",
+  "generated_at": "2026-12-09T20:27:26.005Z",
   "timezone": "Asia/Seoul",
   "repos": [
     {
@@ -19,8 +19,15 @@
       "has_pages": true,
       "github_pages_url": "https://kthss01.github.io/mini-project-hub-site-codex/",
       "deployment_url": "",
-      "total_commits": 2876,
+      "total_commits": 2877,
       "recent_commits": [
+        {
+          "sha": "88abbcd",
+          "message": "chore(data): refresh project cache",
+          "author": "github-actions[bot]",
+          "date_iso": "2026-12-09T05:26:00Z",
+          "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/88abbcdb2bf1eac81f98615c90178d8ef637ee50"
+        },
         {
           "sha": "6c0414a",
           "message": "chore(data): refresh project cache",
@@ -83,13 +90,6 @@
           "author": "github-actions[bot]",
           "date_iso": "2026-12-05T16:58:02Z",
           "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/b42769c730e13337f4b7ba4bb56624864d1d46d0"
-        },
-        {
-          "sha": "d86f1d7",
-          "message": "chore(data): refresh project cache",
-          "author": "github-actions[bot]",
-          "date_iso": "2026-12-05T07:11:07Z",
-          "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/d86f1d7e7b9a36c875045bf1bc938eb9d7390a1d"
         }
       ],
       "pull_requests": {
@@ -136,10 +136,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-03",
-          "count": 1
-        },
-        {
           "date": "2026-12-04",
           "count": 1
         },
@@ -161,7 +157,11 @@
         },
         {
           "date": "2026-12-09",
-          "count": 1
+          "count": 2
+        },
+        {
+          "date": "2026-12-10",
+          "count": 0
         }
       ]
     },
@@ -298,10 +298,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
           "date": "2026-12-04",
           "count": 0
         },
@@ -323,6 +319,10 @@
         },
         {
           "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
           "count": 0
         }
       ]
@@ -485,10 +485,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
           "date": "2026-12-04",
           "count": 0
         },
@@ -510,6 +506,10 @@
         },
         {
           "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
           "count": 0
         }
       ]
@@ -611,10 +611,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
           "date": "2026-12-04",
           "count": 0
         },
@@ -636,6 +632,10 @@
         },
         {
           "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
           "count": 0
         }
       ]
@@ -773,10 +773,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
           "date": "2026-12-04",
           "count": 0
         },
@@ -798,6 +794,10 @@
         },
         {
           "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
           "count": 0
         }
       ]
@@ -928,10 +928,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
           "date": "2026-12-04",
           "count": 0
         },
@@ -953,6 +949,10 @@
         },
         {
           "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
           "count": 0
         }
       ]
@@ -1054,10 +1054,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
           "date": "2026-12-04",
           "count": 0
         },
@@ -1079,6 +1075,10 @@
         },
         {
           "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
           "count": 0
         }
       ]
@@ -1216,10 +1216,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
           "date": "2026-12-04",
           "count": 0
         },
@@ -1241,6 +1237,10 @@
         },
         {
           "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
           "count": 0
         }
       ]
@@ -1378,10 +1378,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
           "date": "2026-12-04",
           "count": 0
         },
@@ -1403,6 +1399,10 @@
         },
         {
           "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
           "count": 0
         }
       ]
@@ -1540,10 +1540,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
           "date": "2026-12-04",
           "count": 0
         },
@@ -1565,6 +1561,10 @@
         },
         {
           "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
           "count": 0
         }
       ]
@@ -1688,10 +1688,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
           "date": "2026-12-04",
           "count": 0
         },
@@ -1713,6 +1709,10 @@
         },
         {
           "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
           "count": 0
         }
       ]
@@ -1850,10 +1850,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
           "date": "2026-12-04",
           "count": 0
         },
@@ -1875,6 +1871,10 @@
         },
         {
           "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
           "count": 0
         }
       ]
@@ -1998,10 +1998,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
           "date": "2026-12-04",
           "count": 0
         },
@@ -2023,6 +2019,10 @@
         },
         {
           "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
           "count": 0
         }
       ]
@@ -2160,10 +2160,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
           "date": "2026-12-04",
           "count": 0
         },
@@ -2185,6 +2181,10 @@
         },
         {
           "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
           "count": 0
         }
       ]
@@ -2322,10 +2322,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-03",
-          "count": 0
-        },
-        {
           "date": "2026-12-04",
           "count": 0
         },
@@ -2347,6 +2343,10 @@
         },
         {
           "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
           "count": 0
         }
       ]
