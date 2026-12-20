@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-20T19:11:23.560Z",
+  "generated_at": "2026-12-20T23:17:12.064Z",
   "timezone": "Asia/Seoul",
   "repos": [
     {
@@ -19,8 +19,22 @@
       "has_pages": true,
       "github_pages_url": "https://kthss01.github.io/mini-project-hub-site-codex/",
       "deployment_url": "",
-      "total_commits": 2905,
+      "total_commits": 2907,
       "recent_commits": [
+        {
+          "sha": "109faaa",
+          "message": "chore(data): refresh project cache",
+          "author": "github-actions[bot]",
+          "date_iso": "2026-12-20T19:11:25Z",
+          "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/109faaa1bc634f05cd7a49c151fe70fdd95ee933"
+        },
+        {
+          "sha": "fbe1c96",
+          "message": "chore(data): refresh project cache",
+          "author": "github-actions[bot]",
+          "date_iso": "2026-12-20T14:14:47Z",
+          "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/fbe1c960d3ee5ae3d125e0d6b2eb7c25e4f438b5"
+        },
         {
           "sha": "14cba0b",
           "message": "chore(data): refresh project cache",
@@ -76,20 +90,6 @@
           "author": "github-actions[bot]",
           "date_iso": "2026-12-18T23:29:14Z",
           "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/835f2673f8131f1713c32d01e25088f385d7e62c"
-        },
-        {
-          "sha": "0aa6d81",
-          "message": "chore(data): refresh project cache",
-          "author": "github-actions[bot]",
-          "date_iso": "2026-12-18T19:37:35Z",
-          "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/0aa6d81bfe4c199ff4dc4e68f6ebd499e65f78ed"
-        },
-        {
-          "sha": "38d8acc",
-          "message": "chore(data): refresh project cache",
-          "author": "github-actions[bot]",
-          "date_iso": "2026-12-18T14:53:15Z",
-          "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/38d8accf47fda3553c4ea8bbeebdb5ff000f7c70"
         }
       ],
       "pull_requests": {
@@ -136,10 +136,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-14",
-          "count": 2
-        },
-        {
           "date": "2026-12-15",
           "count": 1
         },
@@ -161,7 +157,11 @@
         },
         {
           "date": "2026-12-20",
-          "count": 5
+          "count": 6
+        },
+        {
+          "date": "2026-12-21",
+          "count": 1
         }
       ]
     },
