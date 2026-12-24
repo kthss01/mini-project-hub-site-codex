@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-24T08:35:41.357Z",
+  "generated_at": "2026-12-24T16:16:42.520Z",
   "timezone": "Asia/Seoul",
   "repos": [
     {
@@ -19,63 +19,77 @@
       "has_pages": true,
       "github_pages_url": "https://kthss01.github.io/mini-openworld-diary-claude/",
       "deployment_url": "",
-      "total_commits": 8,
+      "total_commits": 47,
       "recent_commits": [
         {
-          "sha": "cbf5de7",
-          "message": "멀티플레이 계획 문서를 합침",
+          "sha": "8a32c6c",
+          "message": "큰 지도에서 탈것과 게임방을 찾아 바로 이동하고, 게임방을 배경마다 다섯 곳에 둠",
           "author": "kthss01",
-          "date_iso": "2026-12-24T01:06:47Z",
-          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/cbf5de7be49775991975d7e7e991cd05602bd011"
+          "date_iso": "2026-12-24T15:16:49Z",
+          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/8a32c6c1ad84178a805908974017741416291775"
         },
         {
-          "sha": "601409a",
-          "message": "멀티플레이 방식을 WebRTC로 정한 내용 기록",
+          "sha": "11d484a",
+          "message": "가게를 나설 때 카메라가 트인 쪽에 서게 함",
           "author": "kthss01",
-          "date_iso": "2026-12-24T01:05:38Z",
-          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/601409a0621fcebaefb03926b18b349089371de4"
+          "date_iso": "2026-12-24T13:21:34Z",
+          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/11d484aa084c11ac8aaa76871f2095faff2c09ec"
         },
         {
-          "sha": "45b9f2e",
-          "message": "main의 강아지 캐릭터를 합침",
+          "sha": "42ff765",
+          "message": "편의점 자리를 다시 찾고 자전거가 길 쪽을 보게 함",
           "author": "kthss01",
-          "date_iso": "2026-12-24T01:05:00Z",
-          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/45b9f2ed1a8c9f6e020a17969252afec269b0814"
+          "date_iso": "2026-12-24T13:19:51Z",
+          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/42ff7658ed34fd2a557ccc872c0a693a31655ea1"
         },
         {
-          "sha": "5515b15",
-          "message": "링크로 만나 함께 걷기 추가",
+          "sha": "4958132",
+          "message": "자전거와 함께 타기, 용돈과 옷가게와 옷장, 음식값, 게임으로 이어지는 문을 더함",
           "author": "kthss01",
-          "date_iso": "2026-12-24T01:03:08Z",
-          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/5515b153815ba1d480b43fa145c6df13dbe573a2"
+          "date_iso": "2026-12-24T13:12:25Z",
+          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/495813249e9cdcd9d90e618c9c3e74d58a408b38"
         },
         {
-          "sha": "8b3fc08",
-          "message": "함께 산책하기(멀티플레이) 검토와 단계별 계획 추가",
+          "sha": "d6cf9f0",
+          "message": "신설동을 실제 지도 자료(OpenStreetMap)로 다시 지음: 길, 건물, 가게 이름, 역 출구, 어린이공원",
           "author": "kthss01",
-          "date_iso": "2026-12-24T01:01:59Z",
-          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/8b3fc0818ba1dbc3c1715d9abea5c6d4f2022134"
+          "date_iso": "2026-12-24T12:53:31Z",
+          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/d6cf9f045f4d9dc28d35ae27968a7464dd4b46ab"
         },
         {
-          "sha": "317ad78",
-          "message": "강아지 캐릭터 3종과 캐릭터 선택 추가",
+          "sha": "9892c05",
+          "message": "나뭇잎이 주인공과 자동차를 가리면 성글게 비치게 함",
           "author": "kthss01",
-          "date_iso": "2026-12-24T00:50:41Z",
-          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/317ad78216cb8a3a1015f313b14ddcf35820415a"
+          "date_iso": "2026-12-24T12:33:15Z",
+          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/9892c0594abc3eb1e2511461522a2f0931c61aba"
         },
         {
-          "sha": "ef8241b",
-          "message": "누비 이동과 카메라를 부드럽게 개선",
+          "sha": "57a3fe0",
+          "message": "신설동 지도를 여는 시간을 줄임 (모양은 그대로)",
           "author": "kthss01",
-          "date_iso": "2026-12-24T00:33:15Z",
-          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/ef8241ba9353159a52fa5292d0145725e8b00159"
+          "date_iso": "2026-12-24T12:22:52Z",
+          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/57a3fe0e1cea8edf8df9230102a88cceaa7019a0"
         },
         {
-          "sha": "e7f1f3f",
-          "message": "누비의 들판 수첩 첫 버전",
+          "sha": "d645cc5",
+          "message": "신설동 가게에서 실제로 배가 차게 하고, 스쿠터와 마을버스에 운전 성격을 더함",
           "author": "kthss01",
-          "date_iso": "2026-12-24T00:14:30Z",
-          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/e7f1f3f215a708c90a88ff18093d7683121d0f0a"
+          "date_iso": "2026-12-24T12:15:45Z",
+          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/d645cc5831551c53ff7b3b0f1102aac513c94eaa"
+        },
+        {
+          "sha": "6672fc5",
+          "message": "claude/city-cars-0e2e01 합침",
+          "author": "kthss01",
+          "date_iso": "2026-12-24T12:10:20Z",
+          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/6672fc5b81176743c97e82d2dc02adfff1634cb9"
+        },
+        {
+          "sha": "f6d1c87",
+          "message": "claude/food-c09b58 합침",
+          "author": "kthss01",
+          "date_iso": "2026-12-24T12:09:18Z",
+          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/f6d1c879450c0de0070e965a7ac4e416d4bf8b71"
         }
       ],
       "pull_requests": {
@@ -85,10 +99,6 @@
         "recently_merged": []
       },
       "activity_last_7_days": [
-        {
-          "date": "2026-12-18",
-          "count": 0
-        },
         {
           "date": "2026-12-19",
           "count": 0
@@ -111,7 +121,11 @@
         },
         {
           "date": "2026-12-24",
-          "count": 8
+          "count": 46
+        },
+        {
+          "date": "2026-12-25",
+          "count": 1
         }
       ]
     },
@@ -131,8 +145,15 @@
       "has_pages": true,
       "github_pages_url": "https://kthss01.github.io/mini-project-hub-site-codex/",
       "deployment_url": "",
-      "total_commits": 2919,
+      "total_commits": 2920,
       "recent_commits": [
+        {
+          "sha": "223aa6a",
+          "message": "chore(data): refresh project cache",
+          "author": "github-actions[bot]",
+          "date_iso": "2026-12-24T08:35:45Z",
+          "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/223aa6a734953adb2ac637c41189e091cd866b5c"
+        },
         {
           "sha": "3e20b1f",
           "message": "chore(data): refresh project cache",
@@ -195,13 +216,6 @@
           "author": "github-actions[bot]",
           "date_iso": "2026-12-21T21:36:21Z",
           "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/47b1bf7d72673f556e7b1b784029556037719877"
-        },
-        {
-          "sha": "77728e7",
-          "message": "chore(data): refresh project cache",
-          "author": "github-actions[bot]",
-          "date_iso": "2026-12-21T12:52:44Z",
-          "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/77728e7ec553001e8b45834b2aba29118e7ba9a6"
         }
       ],
       "pull_requests": {
@@ -248,10 +262,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-18",
-          "count": 5
-        },
-        {
           "date": "2026-12-19",
           "count": 4
         },
@@ -273,7 +283,11 @@
         },
         {
           "date": "2026-12-24",
-          "count": 2
+          "count": 3
+        },
+        {
+          "date": "2026-12-25",
+          "count": 0
         }
       ]
     },
@@ -410,10 +424,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-18",
-          "count": 0
-        },
-        {
           "date": "2026-12-19",
           "count": 0
         },
@@ -435,6 +445,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ]
@@ -597,10 +611,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-18",
-          "count": 0
-        },
-        {
           "date": "2026-12-19",
           "count": 0
         },
@@ -622,6 +632,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ]
@@ -723,10 +737,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-18",
-          "count": 0
-        },
-        {
           "date": "2026-12-19",
           "count": 0
         },
@@ -748,6 +758,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ]
@@ -885,10 +899,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-18",
-          "count": 0
-        },
-        {
           "date": "2026-12-19",
           "count": 0
         },
@@ -910,6 +920,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ]
@@ -1040,10 +1054,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-18",
-          "count": 0
-        },
-        {
           "date": "2026-12-19",
           "count": 0
         },
@@ -1065,6 +1075,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ]
@@ -1166,10 +1180,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-18",
-          "count": 0
-        },
-        {
           "date": "2026-12-19",
           "count": 0
         },
@@ -1191,6 +1201,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ]
@@ -1328,10 +1342,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-18",
-          "count": 0
-        },
-        {
           "date": "2026-12-19",
           "count": 0
         },
@@ -1353,6 +1363,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ]
@@ -1490,10 +1504,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-18",
-          "count": 0
-        },
-        {
           "date": "2026-12-19",
           "count": 0
         },
@@ -1515,6 +1525,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ]
@@ -1652,10 +1666,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-18",
-          "count": 0
-        },
-        {
           "date": "2026-12-19",
           "count": 0
         },
@@ -1677,6 +1687,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ]
@@ -1800,10 +1814,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-18",
-          "count": 0
-        },
-        {
           "date": "2026-12-19",
           "count": 0
         },
@@ -1825,6 +1835,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ]
@@ -1962,10 +1976,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-18",
-          "count": 0
-        },
-        {
           "date": "2026-12-19",
           "count": 0
         },
@@ -1987,6 +1997,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ]
@@ -2110,10 +2124,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-18",
-          "count": 0
-        },
-        {
           "date": "2026-12-19",
           "count": 0
         },
@@ -2135,6 +2145,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ]
@@ -2272,10 +2286,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-18",
-          "count": 0
-        },
-        {
           "date": "2026-12-19",
           "count": 0
         },
@@ -2297,6 +2307,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ]
@@ -2434,10 +2448,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-18",
-          "count": 0
-        },
-        {
           "date": "2026-12-19",
           "count": 0
         },
@@ -2459,6 +2469,10 @@
         },
         {
           "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
           "count": 0
         }
       ]
