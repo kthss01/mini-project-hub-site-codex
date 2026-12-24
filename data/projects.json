@@ -1,8 +1,120 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-23T20:30:46.156Z",
+  "generated_at": "2026-12-24T01:16:53.995Z",
   "timezone": "Asia/Seoul",
   "repos": [
+    {
+      "id": "kthss01-mini-openworld-diary-claude",
+      "owner": "kthss01",
+      "repo": "mini-openworld-diary-claude",
+      "title": "mini-openworld-diary-claude",
+      "html_url": "https://github.com/kthss01/mini-openworld-diary-claude",
+      "description": "누비의 들판 수첩: 작은 섬을 산책하며 관찰 일기를 쓰는 3D 오픈월드 (Three.js)",
+      "homepage": "https://kthss01.github.io/mini-openworld-diary-claude/",
+      "default_branch": "main",
+      "updated_at": "2026-12-24T00:14:43Z",
+      "thumbnail": "/images/default-thumbnail.svg",
+      "repoUrl": "https://github.com/kthss01/mini-openworld-diary-claude",
+      "demoUrl": "https://kthss01.github.io/mini-openworld-diary-claude/",
+      "has_pages": true,
+      "github_pages_url": "https://kthss01.github.io/mini-openworld-diary-claude/",
+      "deployment_url": "",
+      "total_commits": 8,
+      "recent_commits": [
+        {
+          "sha": "cbf5de7",
+          "message": "멀티플레이 계획 문서를 합침",
+          "author": "kthss01",
+          "date_iso": "2026-12-24T01:06:47Z",
+          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/cbf5de7be49775991975d7e7e991cd05602bd011"
+        },
+        {
+          "sha": "601409a",
+          "message": "멀티플레이 방식을 WebRTC로 정한 내용 기록",
+          "author": "kthss01",
+          "date_iso": "2026-12-24T01:05:38Z",
+          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/601409a0621fcebaefb03926b18b349089371de4"
+        },
+        {
+          "sha": "45b9f2e",
+          "message": "main의 강아지 캐릭터를 합침",
+          "author": "kthss01",
+          "date_iso": "2026-12-24T01:05:00Z",
+          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/45b9f2ed1a8c9f6e020a17969252afec269b0814"
+        },
+        {
+          "sha": "5515b15",
+          "message": "링크로 만나 함께 걷기 추가",
+          "author": "kthss01",
+          "date_iso": "2026-12-24T01:03:08Z",
+          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/5515b153815ba1d480b43fa145c6df13dbe573a2"
+        },
+        {
+          "sha": "8b3fc08",
+          "message": "함께 산책하기(멀티플레이) 검토와 단계별 계획 추가",
+          "author": "kthss01",
+          "date_iso": "2026-12-24T01:01:59Z",
+          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/8b3fc0818ba1dbc3c1715d9abea5c6d4f2022134"
+        },
+        {
+          "sha": "317ad78",
+          "message": "강아지 캐릭터 3종과 캐릭터 선택 추가",
+          "author": "kthss01",
+          "date_iso": "2026-12-24T00:50:41Z",
+          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/317ad78216cb8a3a1015f313b14ddcf35820415a"
+        },
+        {
+          "sha": "ef8241b",
+          "message": "누비 이동과 카메라를 부드럽게 개선",
+          "author": "kthss01",
+          "date_iso": "2026-12-24T00:33:15Z",
+          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/ef8241ba9353159a52fa5292d0145725e8b00159"
+        },
+        {
+          "sha": "e7f1f3f",
+          "message": "누비의 들판 수첩 첫 버전",
+          "author": "kthss01",
+          "date_iso": "2026-12-24T00:14:30Z",
+          "url": "https://github.com/kthss01/mini-openworld-diary-claude/commit/e7f1f3f215a708c90a88ff18093d7683121d0f0a"
+        }
+      ],
+      "pull_requests": {
+        "total_count": 0,
+        "open_count": 0,
+        "open": [],
+        "recently_merged": []
+      },
+      "activity_last_7_days": [
+        {
+          "date": "2026-12-18",
+          "count": 0
+        },
+        {
+          "date": "2026-12-19",
+          "count": 0
+        },
+        {
+          "date": "2026-12-20",
+          "count": 0
+        },
+        {
+          "date": "2026-12-21",
+          "count": 0
+        },
+        {
+          "date": "2026-12-22",
+          "count": 0
+        },
+        {
+          "date": "2026-12-23",
+          "count": 0
+        },
+        {
+          "date": "2026-12-24",
+          "count": 8
+        }
+      ]
+    },
     {
       "id": "kthss01-mini-project-hub-site-codex",
       "owner": "kthss01",
@@ -19,8 +131,15 @@
       "has_pages": true,
       "github_pages_url": "https://kthss01.github.io/mini-project-hub-site-codex/",
       "deployment_url": "",
-      "total_commits": 2917,
+      "total_commits": 2918,
       "recent_commits": [
+        {
+          "sha": "4c6dc55",
+          "message": "chore(data): refresh project cache",
+          "author": "github-actions[bot]",
+          "date_iso": "2026-12-23T20:30:50Z",
+          "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/4c6dc551c7a53dbdd4d900ccdfd471f2d011d366"
+        },
         {
           "sha": "14becee",
           "message": "chore(data): refresh project cache",
@@ -83,13 +202,6 @@
           "author": "github-actions[bot]",
           "date_iso": "2026-12-21T05:00:28Z",
           "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/e45347e574e94cdc0c172723ac0d3d62fdb6f64f"
-        },
-        {
-          "sha": "d50c427",
-          "message": "chore(data): refresh project cache",
-          "author": "github-actions[bot]",
-          "date_iso": "2026-12-20T23:17:17Z",
-          "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/d50c427cb8059ea73f13745b3f2f308de3820525"
         }
       ],
       "pull_requests": {
@@ -161,7 +273,7 @@
         },
         {
           "date": "2026-12-24",
-          "count": 0
+          "count": 1
         }
       ]
     },
