@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-26T09:38:48.538Z",
+  "generated_at": "2026-12-26T16:09:50.656Z",
   "timezone": "Asia/Seoul",
   "repos": [
     {
@@ -100,10 +100,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-20",
-          "count": 0
-        },
-        {
           "date": "2026-12-21",
           "count": 0
         },
@@ -126,6 +122,10 @@
         {
           "date": "2026-12-26",
           "count": 0
+        },
+        {
+          "date": "2026-12-27",
+          "count": 0
         }
       ]
     },
@@ -145,8 +145,15 @@
       "has_pages": true,
       "github_pages_url": "https://kthss01.github.io/mini-project-hub-site-codex/",
       "deployment_url": "",
-      "total_commits": 2927,
+      "total_commits": 2928,
       "recent_commits": [
+        {
+          "sha": "416f3eb",
+          "message": "chore(data): refresh project cache",
+          "author": "github-actions[bot]",
+          "date_iso": "2026-12-26T09:38:53Z",
+          "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/416f3ebd10a7520015657694a51d9e88a99d48a8"
+        },
         {
           "sha": "fc5aa51",
           "message": "chore(data): refresh project cache",
@@ -209,13 +216,6 @@
           "author": "github-actions[bot]",
           "date_iso": "2026-12-24T01:16:58Z",
           "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/3e20b1fbd464a84cc3bca02c60e05683c8f5f0ac"
-        },
-        {
-          "sha": "4c6dc55",
-          "message": "chore(data): refresh project cache",
-          "author": "github-actions[bot]",
-          "date_iso": "2026-12-23T20:30:50Z",
-          "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/4c6dc551c7a53dbdd4d900ccdfd471f2d011d366"
         }
       ],
       "pull_requests": {
@@ -262,10 +262,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-20",
-          "count": 6
-        },
-        {
           "date": "2026-12-21",
           "count": 4
         },
@@ -287,7 +283,11 @@
         },
         {
           "date": "2026-12-26",
-          "count": 3
+          "count": 4
+        },
+        {
+          "date": "2026-12-27",
+          "count": 0
         }
       ]
     },
@@ -424,10 +424,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-20",
-          "count": 0
-        },
-        {
           "date": "2026-12-21",
           "count": 1
         },
@@ -449,6 +445,10 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ]
@@ -611,10 +611,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-20",
-          "count": 0
-        },
-        {
           "date": "2026-12-21",
           "count": 0
         },
@@ -636,6 +632,10 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ]
@@ -737,10 +737,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-20",
-          "count": 0
-        },
-        {
           "date": "2026-12-21",
           "count": 0
         },
@@ -762,6 +758,10 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ]
@@ -899,10 +899,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-20",
-          "count": 0
-        },
-        {
           "date": "2026-12-21",
           "count": 0
         },
@@ -924,6 +920,10 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ]
@@ -1054,10 +1054,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-20",
-          "count": 0
-        },
-        {
           "date": "2026-12-21",
           "count": 0
         },
@@ -1079,6 +1075,10 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ]
@@ -1180,10 +1180,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-20",
-          "count": 0
-        },
-        {
           "date": "2026-12-21",
           "count": 0
         },
@@ -1205,6 +1201,10 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ]
@@ -1342,10 +1342,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-20",
-          "count": 0
-        },
-        {
           "date": "2026-12-21",
           "count": 0
         },
@@ -1367,6 +1363,10 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ]
@@ -1504,10 +1504,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-20",
-          "count": 0
-        },
-        {
           "date": "2026-12-21",
           "count": 0
         },
@@ -1529,6 +1525,10 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ]
@@ -1666,10 +1666,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-20",
-          "count": 0
-        },
-        {
           "date": "2026-12-21",
           "count": 0
         },
@@ -1691,6 +1687,10 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ]
@@ -1814,10 +1814,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-20",
-          "count": 0
-        },
-        {
           "date": "2026-12-21",
           "count": 0
         },
@@ -1839,6 +1835,10 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ]
@@ -1976,10 +1976,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-20",
-          "count": 0
-        },
-        {
           "date": "2026-12-21",
           "count": 0
         },
@@ -2001,6 +1997,10 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ]
@@ -2124,10 +2124,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-20",
-          "count": 0
-        },
-        {
           "date": "2026-12-21",
           "count": 0
         },
@@ -2149,6 +2145,10 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ]
@@ -2286,10 +2286,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-20",
-          "count": 0
-        },
-        {
           "date": "2026-12-21",
           "count": 0
         },
@@ -2311,6 +2307,10 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ]
@@ -2448,10 +2448,6 @@
       },
       "activity_last_7_days": [
         {
-          "date": "2026-12-20",
-          "count": 0
-        },
-        {
           "date": "2026-12-21",
           "count": 0
         },
@@ -2473,6 +2469,10 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ]
