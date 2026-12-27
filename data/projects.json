@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-27T06:57:57.651Z",
+  "generated_at": "2026-12-27T14:24:46.210Z",
   "timezone": "Asia/Seoul",
   "repos": [
     {
@@ -145,8 +145,15 @@
       "has_pages": true,
       "github_pages_url": "https://kthss01.github.io/mini-project-hub-site-codex/",
       "deployment_url": "",
-      "total_commits": 2931,
+      "total_commits": 2932,
       "recent_commits": [
+        {
+          "sha": "db5d957",
+          "message": "chore(data): refresh project cache",
+          "author": "github-actions[bot]",
+          "date_iso": "2026-12-27T06:58:02Z",
+          "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/db5d9571dd85bed1f9ea9e77a64f3c37e55e9f09"
+        },
         {
           "sha": "47358cd",
           "message": "chore(data): refresh project cache",
@@ -209,13 +216,6 @@
           "author": "github-actions[bot]",
           "date_iso": "2026-12-25T02:18:56Z",
           "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/1771a30a960382e6cdcdc40ee429a823c293805b"
-        },
-        {
-          "sha": "8342824",
-          "message": "chore(data): refresh project cache",
-          "author": "github-actions[bot]",
-          "date_iso": "2026-12-24T21:54:10Z",
-          "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/83428245d7be0bbd19ce7222ceb6214680947504"
         }
       ],
       "pull_requests": {
@@ -287,7 +287,7 @@
         },
         {
           "date": "2026-12-27",
-          "count": 3
+          "count": 4
         }
       ]
     },
