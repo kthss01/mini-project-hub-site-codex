@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-30T03:22:33.140Z",
+  "generated_at": "2026-12-30T11:42:00.481Z",
   "timezone": "Asia/Seoul",
   "repos": [
     {
@@ -145,8 +145,15 @@
       "has_pages": true,
       "github_pages_url": "https://kthss01.github.io/mini-project-hub-site-codex/",
       "deployment_url": "",
-      "total_commits": 2941,
+      "total_commits": 2942,
       "recent_commits": [
+        {
+          "sha": "ae6c284",
+          "message": "chore(data): refresh project cache",
+          "author": "github-actions[bot]",
+          "date_iso": "2026-12-30T03:22:38Z",
+          "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/ae6c284c9f1a54acc30462d023c43de342cfac8c"
+        },
         {
           "sha": "ffb9c93",
           "message": "chore(data): refresh project cache",
@@ -209,13 +216,6 @@
           "author": "github-actions[bot]",
           "date_iso": "2026-12-27T14:24:50Z",
           "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/79cc15506f19f2a8b1031fdcb41715b2944bc071"
-        },
-        {
-          "sha": "db5d957",
-          "message": "chore(data): refresh project cache",
-          "author": "github-actions[bot]",
-          "date_iso": "2026-12-27T06:58:02Z",
-          "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/db5d9571dd85bed1f9ea9e77a64f3c37e55e9f09"
         }
       ],
       "pull_requests": {
@@ -287,7 +287,7 @@
         },
         {
           "date": "2026-12-30",
-          "count": 2
+          "count": 3
         }
       ]
     },
@@ -307,8 +307,15 @@
       "has_pages": true,
       "github_pages_url": "https://kthss01.github.io/mini-event-race-dashboard-codex/",
       "deployment_url": "",
-      "total_commits": 126,
+      "total_commits": 127,
       "recent_commits": [
+        {
+          "sha": "edd0595",
+          "message": "chore: sync doc data",
+          "author": "github-actions[bot]",
+          "date_iso": "2026-12-30T04:39:59Z",
+          "url": "https://github.com/kthss01/mini-event-race-dashboard-codex/commit/edd05951f618634adca8f0ef7ab9423ab34bf27d"
+        },
         {
           "sha": "8726aa8",
           "message": "chore: sync doc data",
@@ -371,13 +378,6 @@
           "author": "github-actions[bot]",
           "date_iso": "2026-11-18T14:57:50Z",
           "url": "https://github.com/kthss01/mini-event-race-dashboard-codex/commit/4b561a863cbb4cd268f09177f1721344dddf29c9"
-        },
-        {
-          "sha": "2be34a3",
-          "message": "chore: sync doc data",
-          "author": "github-actions[bot]",
-          "date_iso": "2026-11-18T00:23:29Z",
-          "url": "https://github.com/kthss01/mini-event-race-dashboard-codex/commit/2be34a3481abc7505a88daa5fd0ff369f7431ada"
         }
       ],
       "pull_requests": {
@@ -449,7 +449,7 @@
         },
         {
           "date": "2026-12-30",
-          "count": 0
+          "count": 1
         }
       ]
     },
