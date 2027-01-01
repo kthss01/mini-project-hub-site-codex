@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2027-01-01T03:40:15.952Z",
+  "generated_at": "2027-01-01T12:27:24.842Z",
   "timezone": "Asia/Seoul",
   "repos": [
     {
@@ -145,8 +145,15 @@
       "has_pages": true,
       "github_pages_url": "https://kthss01.github.io/mini-project-hub-site-codex/",
       "deployment_url": "",
-      "total_commits": 2948,
+      "total_commits": 2949,
       "recent_commits": [
+        {
+          "sha": "bef14ee",
+          "message": "chore(data): refresh project cache",
+          "author": "github-actions[bot]",
+          "date_iso": "2027-01-01T03:40:20Z",
+          "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/bef14ee801f7582553742638e0913d472496dfeb"
+        },
         {
           "sha": "ed29cf2",
           "message": "chore(data): refresh project cache",
@@ -209,13 +216,6 @@
           "author": "github-actions[bot]",
           "date_iso": "2026-12-29T16:28:06Z",
           "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/b7a5bdda8339bb4a3ede4d8f7f5cb584eb83e68a"
-        },
-        {
-          "sha": "eb6ee7b",
-          "message": "chore(data): refresh project cache",
-          "author": "github-actions[bot]",
-          "date_iso": "2026-12-29T07:59:47Z",
-          "url": "https://github.com/kthss01/mini-project-hub-site-codex/commit/eb6ee7bf667eedce6f6f56d8f197b465a43c9fb9"
         }
       ],
       "pull_requests": {
@@ -287,7 +287,7 @@
         },
         {
           "date": "2027-01-01",
-          "count": 2
+          "count": 3
         }
       ]
     },
@@ -2169,8 +2169,29 @@
       "has_pages": true,
       "github_pages_url": "https://kthss01.github.io/mini-spectrum-maze-reboot/",
       "deployment_url": "",
-      "total_commits": 61,
+      "total_commits": 64,
       "recent_commits": [
+        {
+          "sha": "c692516",
+          "message": "docs: add Claude Code implementation handoff for new web project",
+          "author": "kthss01",
+          "date_iso": "2027-01-01T07:13:18Z",
+          "url": "https://github.com/kthss01/mini-spectrum-maze-reboot/commit/c6925169c8fe82ccbc8e817afa66d67d2975fe7a"
+        },
+        {
+          "sha": "da125fd",
+          "message": "docs: propose a new web-first Spectrum Reborn project",
+          "author": "kthss01",
+          "date_iso": "2027-01-01T07:12:30Z",
+          "url": "https://github.com/kthss01/mini-spectrum-maze-reboot/commit/da125fd94a00f8a15536ca33227db0bf0533060e"
+        },
+        {
+          "sha": "275b704",
+          "message": "docs: preserve original Spectrum concept and Unity project history",
+          "author": "kthss01",
+          "date_iso": "2027-01-01T07:08:53Z",
+          "url": "https://github.com/kthss01/mini-spectrum-maze-reboot/commit/275b704aa10afc0a25d3efa75cea670b0b295d52"
+        },
         {
           "sha": "7c92aaf",
           "message": "Merge pull request #17 from kthss01/codex/create-project-thumbnail",
@@ -2219,27 +2240,6 @@
           "author": "kthss01",
           "date_iso": "2026-02-06T06:47:46Z",
           "url": "https://github.com/kthss01/mini-spectrum-maze-reboot/commit/8206f00083cbee23dc3e67ebc540470a8e9bf93b"
-        },
-        {
-          "sha": "49b8d0a",
-          "message": "Optimize ahead-tile highlight lookup with grid index",
-          "author": "kthss01",
-          "date_iso": "2026-02-06T06:47:19Z",
-          "url": "https://github.com/kthss01/mini-spectrum-maze-reboot/commit/49b8d0aa45258b1fb55af33602bf7797043ef4ed"
-        },
-        {
-          "sha": "7017794",
-          "message": "Merge pull request #13 from kthss01/codex/refactor-auto-move-logic-in-gameengine",
-          "author": "kthss01",
-          "date_iso": "2026-02-06T06:42:24Z",
-          "url": "https://github.com/kthss01/mini-spectrum-maze-reboot/commit/70177949261488e1618cd4bcb69bca2d76910ea1"
-        },
-        {
-          "sha": "72832b4",
-          "message": "Refine auto-move condition and sync concept docs",
-          "author": "kthss01",
-          "date_iso": "2026-02-06T06:41:45Z",
-          "url": "https://github.com/kthss01/mini-spectrum-maze-reboot/commit/72832b41f3be7c8c20d8e15e2c788b7d42fb5c69"
         }
       ],
       "pull_requests": {
@@ -2311,7 +2311,7 @@
         },
         {
           "date": "2027-01-01",
-          "count": 0
+          "count": 3
         }
       ]
     },
